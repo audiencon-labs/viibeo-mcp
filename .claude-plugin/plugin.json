@@ -1,0 +1,15 @@
+{
+  "name": "viibeo",
+  "version": "1.4.0",
+  "description": "Make faceless short videos, creator ads and animated ads, then post them to TikTok, Reels and Shorts.",
+  "author": {
+    "name": "Viibeo",
+    "email": "contact@viibeo.com",
+    "url": "https://www.viibeo.com"
+  },
+  "homepage": "https://www.viibeo.com/agents",
+  "repository": "https://github.com/audiencon-labs/viibeo-mcp",
+  "license": "MIT",
+  "keywords": ["tiktok", "short-video", "ai-video", "ugc-ads", "mcp"],
+  "mcpServers": "./.mcp.json"
+}

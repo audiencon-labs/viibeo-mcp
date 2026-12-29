@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.viibeo/viibeo",
+  "title": "Viibeo",
+  "description": "Make faceless short videos and UGC ads, then post them to TikTok, Reels and Shorts.",
+  "version": "1.4.0",
+  "websiteUrl": "https://www.viibeo.com/agents",
+  "repository": {
+    "url": "https://github.com/audiencon-labs/viibeo-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.viibeo.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.viibeo.com/api/mcp"
+    }
+  ]
+}

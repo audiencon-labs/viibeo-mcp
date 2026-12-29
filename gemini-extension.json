@@ -1,0 +1,11 @@
+{
+  "name": "viibeo",
+  "version": "1.4.0",
+  "description": "Make faceless short videos, creator ads and animated ads, then post them to TikTok, Reels and Shorts.",
+  "mcpServers": {
+    "viibeo": {
+      "httpUrl": "https://www.viibeo.com/api/mcp"
+    }
+  },
+  "contextFileName": "SKILL.md"
+}
